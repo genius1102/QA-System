@@ -1,0 +1,27 @@
+# ============================================================
+# DeepLearning 项目依赖清单
+# 基于 MindNLP 的大模型问答 + 电商领域 LoRA 微调
+# ============================================================
+
+# --- 方案 A: MindSpore 后端（推荐用于云上 ModelArts）---
+mindspore>=2.3.0
+mindnlp>=0.3.0
+
+# --- 方案 B: PyTorch 后端（本地开发 / Windows）---
+# 如果本地是 Windows，MindSpore 只支持 CPU，建议用 PyTorch：
+torch>=2.0.0
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.28.0
+
+# --- 交互界面 ---
+gradio>=4.0.0
+
+# --- 数据处理 ---
+datasets>=2.18.0
+pandas>=2.0.0
+
+# --- 工具 ---
+tqdm>=4.66.0
+sentencepiece>=0.2.0
+protobuf>=3.20.0
